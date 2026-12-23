@@ -1,0 +1,9 @@
+specimen_id,color_code,film_formulation,nominal_thickness_um,gauge_length_mm,cross_sectional_area_mm2,crosshead_speed_mm_per_min,grip_type,instrument,peak_force_N,tensile_strength_MPa,elongation_at_break_pct,notes
+R1,Red,LDPE,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.468,27.422,456.834,All three readings agree with the tester display photograph.
+R2,Red,LDPE,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.764,30.711,460.316,Handwritten bench record.
+R3,Red,LDPE,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.036,22.622,424.340,Handwritten bench record.
+R4,Red,LDPE,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.581,28.678,487.830,Handwritten bench record.
+B1,Blue,LDPE/EVA,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.591,28.789,493.034,Handwritten bench record.
+B2,Blue,LDPE/EVA,25,50.000,0.090,300,Manual,HESON electronic tensile tester,2.219,24.656,488.840,Handwritten force checked against displayed area and recorded strength.
+B3,Blue,LDPE/EVA,25,50.000,0.090,300,Manual,HESON electronic tensile tester,3.436,38.178,596.080,Force and elongation agree with the tester display photograph.
+B4,Blue,LDPE/EVA,25,50.000,0.090,300,Manual,HESON electronic tensile tester,3.425,38.056,521.694,Handwritten force checked against displayed area and recorded strength.
